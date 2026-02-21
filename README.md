@@ -1765,7 +1765,6 @@ Update Time, five active automations, webhooks.
   * [WrapPixel](https://www.wrappixel.com/) вЂ” Download High Quality Free and Premium Admin dashboard template created with Angular, React, VueJs, NextJS, and NuxtJS!
 HTML Themes and UI Kits to create your applications faster!
 
-**[в¬†пёЏ Back to Top](#table-of-contents)**
-"€§¬Ґ­Ґ­ЁҐ ®в branch2 - Їа ўЄ  A" 
-"€§¬Ґ­Ґ­ЁҐ ®в branch2 - Їа ўЄ  B" 
-"€§¬Ґ­Ґ­ЁҐ ®в branch2 - Їа ўЄ  C" 
+"Изменение от branch2 - правка A, Изменение от branch1 - правка 1" 
+"Изменение от branch2 - правка B, Изменение от branch1 - правка 2" 
+"Изменение от branch2 - правка C, Изменение от branch1 - правка 3" 
